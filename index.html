@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Juan Camilo Arias — Custom Chrome Extensions (Manifest V3), Python & Excel Automation, and Offline-First Web Apps. Published Chrome Web Store developer.">
+  <title>Juan Camilo Arias — Chrome Extensions (MV3) &amp; Python Automation Developer</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <!-- Top Nav -->
+    <header class="site-nav">
+      <a href="#top" class="nav-brand">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span>Juan Camilo Arias</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#process" data-i18n="navProcess">Process</a>
+        <a href="#contact" data-i18n="navContact">Hire Me</a>
+        <button type="button" class="lang-btn" id="langToggleBtn">ES</button>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="availability-pill">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="heroAvailability">Available for freelance projects · Fast 2–5 day delivery</span>
+      </div>
+      <h1 class="hero-title" data-i18n="heroTitle">Custom Chrome Extensions (Manifest V3), Python Automations &amp; Offline Web Apps</h1>
+      <p class="hero-sub" data-i18n="heroSub">Published Chrome Web Store developer. I turn repetitive browser tasks, messy Excel/PDF pipelines, and manual business workflows into clean, automated tools tested in real Headless Chromium.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary" data-i18n="heroPrimaryCta">Start a Project</a>
+        <a href="#projects" class="btn btn-secondary" data-i18n="heroSecondaryCta">See Live Products</a>
+        <a href="https://github.com/Juanwar89" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub @Juanwar89</a>
+      </div>
+
+      <div class="proof-strip">
+        <div class="proof-item">
+          <strong class="proof-num">2</strong>
+          <span class="proof-lbl" data-i18n="proofStore">Chrome Web Store Extensions</span>
+        </div>
+        <div class="proof-item">
+          <strong class="proof-num">MV3</strong>
+          <span class="proof-lbl" data-i18n="proofMv3">Side Panel &amp; CSP Compliant</span>
+        </div>
+        <div class="proof-item">
+          <strong class="proof-num">100%</strong>
+          <span class="proof-lbl" data-i18n="proofLocal">Local-First &amp; Automated Tests</span>
+        </div>
+        <div class="proof-item">
+          <strong class="proof-num">EN / ES</strong>
+          <span class="proof-lbl" data-i18n="proofLang">Bilingual Communication</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="servicesEyebrow">PRODUCTIZED SERVICES</span>
+        <h2 class="section-title" data-i18n="servicesTitle">Clear scope, fixed pricing, production-ready code</h2>
+      </div>
+
+      <div class="cards-3" id="servicesGrid"></div>
+    </section>
+
+    <!-- Shipped Projects -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="projectsEyebrow">VERIFIED WORK</span>
+        <h2 class="section-title" data-i18n="projectsTitle">Live extensions &amp; apps you can test right now</h2>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- Workflow Process -->
+    <section class="section" id="process">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="processEyebrow">HOW WE WORK</span>
+        <h2 class="section-title" data-i18n="processTitle">From messy problem to shipped tool in days</h2>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-num">01</div>
+          <h3 data-i18n="step1Title">Exact Scope &amp; Fast Quote</h3>
+          <p data-i18n="step1Desc">You describe the manual workflow or extension idea. Within hours you get a clear fixed price, milestone plan, and exact delivery date.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">02</div>
+          <h3 data-i18n="step2Title">Clean Build + Automated Tests</h3>
+          <p data-i18n="step2Desc">Strict Manifest V3 security hygiene (zero inline scripts or unsafe HTML), tested across real Chromium DOM edge cases before handoff.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">03</div>
+          <h3 data-i18n="step3Title">Ready-to-Use Delivery</h3>
+          <p data-i18n="step3Desc">You receive full source code, packaged Chrome Web Store .zip or standalone executable/web app, plus clear setup documentation.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Project Brief Builder & Contact -->
+    <section class="section" id="contact">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <span class="eyebrow" data-i18n="contactEyebrow">LET'S BUILD</span>
+          <h2 class="section-title" data-i18n="contactTitle">Need a Chrome extension, script, or web tool?</h2>
+          <p class="contact-desc" data-i18n="contactDesc">Pick what you need to generate a clean project brief you can send directly by email, Fiverr, or Upwork.</p>
+
+          <div class="direct-links" id="directLinksRow"></div>
+        </div>
+
+        <div class="brief-box">
+          <div class="field-group">
+            <label class="field-label" for="briefService" data-i18n="briefServiceLabel">Service needed</label>
+            <select id="briefService" class="field-input">
+              <option value="chrome_ext" data-i18n="optChromeExt">Custom Chrome Extension (Manifest V3)</option>
+              <option value="python_auto" data-i18n="optPythonAuto">Python / Excel / PDF Automation</option>
+              <option value="offline_web" data-i18n="optOfflineWeb">Offline Web App / WhatsApp Ordering Catalog</option>
+              <option value="bugfix_mv3" data-i18n="optBugfix">MV2 to MV3 Migration or Bug Fix</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="briefTimeline" data-i18n="briefTimelineLabel">Target timeline</label>
+            <select id="briefTimeline" class="field-input">
+              <option value="urgent" data-i18n="optUrgent">Fast track (1–3 days)</option>
+              <option value="standard" data-i18n="optStandard">Standard (4–7 days)</option>
+              <option value="flexible" data-i18n="optFlexible">Flexible (1–2 weeks)</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="briefDetails" data-i18n="briefDetailsLabel">Short description of your task</label>
+            <textarea id="briefDetails" class="field-input field-area" rows="3" placeholder="e.g. Extract invoice totals from 50 PDFs into Excel, or add a Side Panel helper to our CRM..."></textarea>
+          </div>
+          <div class="brief-actions">
+            <button type="button" class="btn btn-primary" id="copyBriefBtn" data-i18n="copyBriefBtn">Copy Project Brief</button>
+            <button type="button" class="btn btn-secondary" id="emailBriefBtn" data-i18n="emailBriefBtn">Open in Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© 2026 Juan Camilo Arias (@Juanwar89)</span>
+      <span data-i18n="footerStack">Built with pure HTML, CSS &amp; JS · Hosted on GitHub Pages</span>
+    </footer>
+  </div>
+
+  <div class="toast is-hidden" id="toastEl" role="status" aria-live="polite"></div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
