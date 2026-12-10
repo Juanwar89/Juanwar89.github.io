@@ -48,8 +48,11 @@ RUNNER_JS = r"""
     if (document.querySelectorAll("#servicesGrid .service-card").length !== 3) {
       report.errors.push("Expected 3 services");
     }
-    if (document.querySelectorAll("#projectsGrid .project-card").length !== 5) {
-      report.errors.push("Expected 5 projects");
+    if (document.querySelectorAll("#projectsGrid .project-card").length !== 6) {
+      report.errors.push("Expected 6 projects");
+    }
+    if (!document.getElementById("projectsGrid").textContent.includes("PromptMask")) {
+      report.errors.push("Missing PromptMask card");
     }
     if (!document.getElementById("projectsGrid").textContent.includes("Invoice2Sheet")) {
       report.errors.push("Missing Invoice2Sheet card");

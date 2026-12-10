@@ -5,6 +5,7 @@
   const CONTACT_CONFIG = {
     email: "ariasjuancamilo02@gmail.com",
     githubUrl: "https://github.com/Juanwar89",
+    kofiUrl: "https://ko-fi.com/juanwar89",
     fiverrUrl: "",
     upworkUrl: ""
   };
@@ -196,6 +197,17 @@
   ];
 
   const PROJECTS = [
+    {
+      liveBadge: { en: "Live AI Privacy Tool", es: "Herramienta IA en Vivo" },
+      stack: ["Reversible PII", "Zero Uploads", "API Secrets"],
+      title: "PromptMask — Reversible PII Scrubber for AI Prompts",
+      desc: {
+        en: "Mask client names, emails, Tax IDs (NIT/RFC/RUT/SSN), and API keys locally before pasting into ChatGPT, Claude, or Gemini — then restore original values from the AI reply in 1 click.",
+        es: "Anonimiza nombres de clientes, correos, NIT/RFC/RUT/SSN y llaves API en tu navegador antes de pegarlos en ChatGPT, Claude o Gemini, y restaura los datos reales en 1 clic."
+      },
+      liveUrl: "https://juanwar89.github.io/promptmask/",
+      repoUrl: "https://github.com/Juanwar89/promptmask"
+    },
     {
       liveBadge: { en: "Live Web Utility", es: "Herramienta Web en Vivo" },
       stack: ["Client-Side PDF", "Zero Uploads", "Excel CSV"],
@@ -413,6 +425,17 @@
           href: "mailto:" + CONTACT_CONFIG.email,
           className: "btn btn-secondary btn-sm",
           textContent: tr("emailBtnLabel")
+        })
+      );
+    }
+    if (CONTACT_CONFIG.kofiUrl) {
+      row.appendChild(
+        el("a", {
+          href: CONTACT_CONFIG.kofiUrl,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          className: "btn btn-secondary btn-sm",
+          textContent: "Ko-fi / Pro Keys"
         })
       );
     }
