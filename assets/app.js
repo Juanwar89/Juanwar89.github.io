@@ -6,7 +6,7 @@
     email: "ariasjuancamilo02@gmail.com",
     githubUrl: "https://github.com/Juanwar89",
     kofiUrl: "https://ko-fi.com/juanwar89",
-    fiverrUrl: "",
+    fiverrUrl: "https://www.fiverr.com/juanwar89",
     upworkUrl: ""
   };
 
