@@ -197,6 +197,17 @@
 
   const PROJECTS = [
     {
+      liveBadge: { en: "Live Web Utility", es: "Herramienta Web en Vivo" },
+      stack: ["Client-Side PDF", "Zero Uploads", "Excel CSV"],
+      title: "Invoice2Sheet — Local PDF Invoice to Excel CSV",
+      desc: {
+        en: "100% browser-local PDF (FlateDecode) and text invoice extractor supporting US (EIN/USD), Colombia (NIT/COP), Mexico (RFC/MXN), Chile (RUT/CLP), and EU (VAT/EUR) formats with zero server uploads.",
+        es: "Extractor local en navegador de facturas PDF (FlateDecode) y texto a Excel CSV con soporte para Colombia (NIT/COP), México (RFC/MXN), Chile (RUT/CLP), EE. UU. y Europa sin subir archivos."
+      },
+      liveUrl: "https://juanwar89.github.io/invoice2sheet-local/",
+      repoUrl: "https://github.com/Juanwar89/invoice2sheet-local"
+    },
+    {
       liveBadge: { en: "Live on Chrome Web Store", es: "Publicado en Chrome Web Store" },
       stack: ["Manifest V3", "Side Panel API", "Headless E2E"],
       title: "ThreadDock — AI Chat Folders, TOC & Export",
