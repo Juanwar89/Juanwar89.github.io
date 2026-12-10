@@ -205,7 +205,7 @@
         en: "Privacy-first Chrome MV3 + Python MCP server with a C++20 linear-time secret redactor, full-page DOM/tables, stitched screenshots, Live Auto-Sync, and human Approve/Reject gates for Antigravity, Claude & Cursor.",
         es: "Puente opt-in Chrome MV3 + servidor MCP en Python con redactor de secretos en C++20, DOM/tablas completas, captura cosida, Modo En Vivo y aprobación humana para Antigravity, Claude y Cursor."
       },
-      liveUrl: "https://github.com/Juanwar89/tablens-mcp/releases/tag/v0.2.0",
+      liveUrl: "https://juanwar89.github.io/tablens-mcp/",
       repoUrl: "https://github.com/Juanwar89/tablens-mcp"
     },
     {
