@@ -1,0 +1,69 @@
+name: Cloud QA & 24/7 Uptime Watchdog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "20 13 * * *"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  cloud-qa:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    name: Portfolio i18n & Headless Chrome E2E
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run portfolio tests
+        run: python -m unittest discover -s tests -v
+
+  uptime-watchdog:
+    if: github.event_name == 'schedule'
+    name: Daily Portfolio & llms.txt Uptime Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify root site and llms.txt return HTTP 200
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          STATUS_MAIN=$(curl -s -o /dev/null -w "%{http_code}" https://juanwar89.github.io/)
+          STATUS_LLMS=$(curl -s -o /dev/null -w "%{http_code}" https://juanwar89.github.io/llms.txt)
+          echo "Main HTTP: $STATUS_MAIN | llms.txt HTTP: $STATUS_LLMS"
+          if [ "$STATUS_MAIN" != "200" ] || [ "$STATUS_LLMS" != "200" ]; then
+            gh issue create --repo "$REPO" \
+              --title "[Uptime Alert] Juanwar89.github.io returned non-200 ($STATUS_MAIN / $STATUS_LLMS)" \
+              --body "Automated daily check detected non-200 HTTP response on portfolio or /llms.txt."
+            exit 1
+          fi
+
+  support-triage:
+    if: >-
+      github.event_name == 'issues' &&
+      github.event.action == 'opened' &&
+      github.event.issue.user.login != 'Juanwar89' &&
+      !endsWith(github.event.issue.user.login, '[bot]')
+    name: 24/7 Inquiry Receipt
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm receipt to external user
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUM" --repo "$REPO" --body "Thanks for reaching out! Confirming receipt of your message — Juan will review and follow up shortly."
