@@ -39,8 +39,9 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
         return
 
 
-class ReusableTCPServer(socketserver.TCPServer):
+class ReusableTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
     allow_reuse_address = True
+    daemon_threads = True
 
 
 RUNNER_JS = r"""
@@ -137,10 +138,12 @@ class PortfolioTestCase(unittest.TestCase):
                         [
                             browser,
                             "--headless=new",
+                            "--no-sandbox",
+                            "--disable-dev-shm-usage",
                             "--disable-gpu",
                             "--no-first-run",
                             f"--user-data-dir={prof}",
-                            "--virtual-time-budget=7000",
+                            "--virtual-time-budget=3500",
                             "--dump-dom",
                             f"http://127.0.0.1:{port}/index_e2e.html",
                         ],
