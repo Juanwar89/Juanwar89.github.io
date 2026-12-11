@@ -59,6 +59,7 @@
       emailBriefBtn: "Open in Email",
       footerStack: "Built with pure HTML, CSS & JS · Hosted on GitHub Pages",
       liveDemoBtn: "Live Product",
+      chromeStoreBtn: "Chrome Web Store",
       sourceCodeBtn: "Source Code",
       copiedBriefToast: "Project brief copied to clipboard",
       emailBtnLabel: "Email Me",
@@ -113,6 +114,7 @@
       emailBriefBtn: "Enviar por Correo",
       footerStack: "Hecho en HTML, CSS y JS puro · Alojado en GitHub Pages",
       liveDemoBtn: "Ver en Vivo",
+      chromeStoreBtn: "Chrome Web Store",
       sourceCodeBtn: "Código Fuente",
       copiedBriefToast: "Resumen del proyecto copiado",
       emailBtnLabel: "Escribir Correo",
@@ -198,7 +200,7 @@
 
   const PROJECTS = [
     {
-      liveBadge: { en: "Open-Source MCP Server", es: "Servidor MCP Open-Source" },
+      liveBadge: { en: "Chrome Web Store + MCP", es: "Chrome Web Store + MCP" },
       stack: ["MCP Protocol", "Chrome MV3", "C++20 Redactor"],
       title: "TabLens MCP — Opt-In Browser Context Bridge for AI Agents",
       desc: {
@@ -206,6 +208,7 @@
         es: "Puente opt-in Chrome MV3 + servidor MCP en Python con redactor de secretos en C++20, DOM/tablas completas, captura cosida, Modo En Vivo y aprobación humana para Antigravity, Claude y Cursor."
       },
       liveUrl: "https://juanwar89.github.io/tablens-mcp/",
+      storeUrl: "https://chromewebstore.google.com/detail/lkonogpbkgjkbegiddmboffofhihhbgc",
       repoUrl: "https://github.com/Juanwar89/tablens-mcp"
     },
     {
@@ -390,6 +393,17 @@
             rel: "noopener noreferrer",
             className: "btn btn-primary btn-sm",
             textContent: tr("liveDemoBtn")
+          })
+        );
+      }
+      if (proj.storeUrl) {
+        links.push(
+          el("a", {
+            href: proj.storeUrl,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            className: "btn btn-secondary btn-sm",
+            textContent: tr("chromeStoreBtn")
           })
         );
       }
