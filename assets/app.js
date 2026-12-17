@@ -18,7 +18,7 @@
       heroAvailability: "Available for 72h fixed-scope builds · Private MCP & Chrome MV3",
       heroTitle: "Private MCP Servers, Custom Chrome MV3 Extensions & Local-First AI Tools",
       heroSub:
-        "Published Chrome Web Store developer (Glama Grade A MCP author, listed in 8 curated open-source directories). I build private MCP browser bridges, Chrome Side Panel extensions, and offline Python/PDF automations tested in Headless Chromium.",
+        "Published Chrome Web Store developer (Glama Grade A MCP author, listed in 9 curated open-source directories). I build private MCP browser bridges, Chrome Side Panel extensions, and offline Python/PDF automations tested in Headless Chromium.",
       heroPrimaryCta: "Request 72h Custom Build ($250)",
       heroSecondaryCta: "See Live Products",
       heroShopCta: "Pro Packs ($9–$19)",
@@ -74,7 +74,7 @@
       heroAvailability: "Disponible para entregas en 72h · MCP Privados y Chrome MV3",
       heroTitle: "Servidores MCP Privados, Extensiones Chrome MV3 y Herramientas IA Locales",
       heroSub:
-        "Desarrollador con extensiones publicadas en Chrome Web Store (autor MCP calificado Nota A en Glama, listado en 8 directorios open-source). Construyo puentes MCP privados, paneles laterales de Chrome y automatizaciones Python/PDF probadas en Headless Chromium.",
+        "Desarrollador con extensiones publicadas en Chrome Web Store (autor MCP calificado Nota A en Glama, listado en 9 directorios open-source). Construyo puentes MCP privados, paneles laterales de Chrome y automatizaciones Python/PDF probadas en Headless Chromium.",
       heroPrimaryCta: "Pedir Desarrollo en 72h ($250)",
       heroSecondaryCta: "Ver Productos en Vivo",
       heroShopCta: "Packs Pro ($9–$19)",
