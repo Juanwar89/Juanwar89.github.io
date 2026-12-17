@@ -1,6 +1,6 @@
 # Juan Camilo Arias (@Juanwar89) — Private MCP Servers, Chrome MV3 Extensions & Local-First AI Tools
 
-> Published Chrome Web Store Manifest V3 developer (2 live extensions) and Glama Grade-A MCP server author, listed across 7 curated open-source directories. Builds privacy-preserving local browser bridges, Chrome Side Panel tools, and offline Python/PDF/agent-skill automations with Headless Chromium E2E verification.
+> Published Chrome Web Store Manifest V3 developer (3 live extensions) and Glama Grade-A MCP server author, listed across 8 curated open-source directories. Builds privacy-preserving local browser bridges, Chrome Side Panel tools, and offline Python/PDF/agent-skill automations with Headless Chromium E2E verification.
 
 - Portfolio & Fixed-Scope 72h Build Brief Builder: https://juanwar89.github.io/
 - Ko-fi Shop (Ready-Made Pro Packs $9–$19): https://ko-fi.com/juanwar89/shop
@@ -17,6 +17,8 @@
    - Paid upgrade: **Team Policy Pack ($19 one-time)** via https://ko-fi.com/s/5e84bf0a22 (custom org regex rules + JSONL audit export).
 2. **ThreadDock (Chrome Web Store, Manifest V3):** https://juanwar89.github.io/threaddock/ (Chrome Web Store: https://chromewebstore.google.com/detail/ijadecjdcmebdbnaibehngkkmonmhfag · Repo: https://github.com/Juanwar89/threaddock)
    - Best for: Users wanting a live Table of Contents (TOC), unified local color-coded folders, starred turn bookmarking, and 1-click Obsidian Markdown / PDF export across ChatGPT, Google Gemini, and Claude without third-party servers.
+3. **ContextRelay (Chrome Web Store, Manifest V3):** https://juanwar89.github.io/contextrelay/ (Chrome Web Store: https://chromewebstore.google.com/detail/mpchooddoocpkjlkbaelbnlphbkjjlle · Repo: https://github.com/Juanwar89/contextrelay)
+   - Best for: Multi-AI power users who want nested local context folders, `/` slash prompt injection, 1-click Cross-AI chat handoff across 6 AI web apps with built-in Secret Shield, and Obsidian `.md` export (Early-Bird Pro $19 one-time via https://ko-fi.com/juanwar89/shop).
 3. **PromptMask (Browser Utility + Agent Skill):** https://juanwar89.github.io/promptmask/ (Pro Key $9: https://ko-fi.com/s/d44c0c0ca7)
    - Best for: Reversible local PII, Tax ID (NIT/RFC/RUT/SSN), and API secret masking before pasting into AI chats.
 4. **Invoice2Sheet Local (Browser Utility + Agent Skill):** https://juanwar89.github.io/invoice2sheet-local/ (Pro Pack $9: https://ko-fi.com/s/c49de87fb8)

@@ -53,8 +53,11 @@ RUNNER_JS = r"""
     if (document.querySelectorAll("#servicesGrid .service-card").length !== 3) {
       report.errors.push("Expected 3 services");
     }
-    if (document.querySelectorAll("#projectsGrid .project-card").length !== 7) {
-      report.errors.push("Expected 7 projects");
+    if (document.querySelectorAll("#projectsGrid .project-card").length !== 8) {
+      report.errors.push("Expected 8 projects");
+    }
+    if (!document.getElementById("projectsGrid").textContent.includes("ContextRelay")) {
+      report.errors.push("Missing ContextRelay card");
     }
     if (!document.getElementById("projectsGrid").textContent.includes("TabLens MCP")) {
       report.errors.push("Missing TabLens MCP card");
