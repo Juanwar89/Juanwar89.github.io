@@ -225,11 +225,11 @@
     },
     {
       liveBadge: { en: "Live Web Utility", es: "Herramienta Web en Vivo" },
-      stack: ["Client-Side PDF", "Zero Uploads", "Excel CSV"],
-      title: "Invoice2Sheet — Local PDF Invoice to Excel CSV",
+      stack: ["Mozilla PDF.js", "Bank Tie-Out", "QuickBooks / Siigo CSV"],
+      title: "Invoice2Sheet — Local PDF Bank Statement & Invoice to CSV",
       desc: {
-        en: "100% browser-local PDF (FlateDecode) and text invoice extractor supporting US (EIN/USD), Colombia (NIT/COP), Mexico (RFC/MXN), Chile (RUT/CLP), and EU (VAT/EUR) formats with zero server uploads.",
-        es: "Extractor local en navegador de facturas PDF (FlateDecode) y texto a Excel CSV con soporte para Colombia (NIT/COP), México (RFC/MXN), Chile (RUT/CLP), EE. UU. y Europa sin subir archivos."
+        en: "100% browser-local PDF.js extractor for bank statements (Bancolombia, Davivienda, Chase, BofA) and invoices with Opening + Credits - Debits = Closing tie-out, QuickBooks 3-column CSV, and Siigo export.",
+        es: "Extractor local en navegador con Mozilla PDF.js para extractos bancarios (Bancolombia, Davivienda, Chase, BofA) y facturas con cuadre matemático, QuickBooks 3 columnas y Siigo CSV sin subir archivos."
       },
       liveUrl: "https://juanwar89.github.io/invoice2sheet-local/",
       repoUrl: "https://github.com/Juanwar89/invoice2sheet-local"

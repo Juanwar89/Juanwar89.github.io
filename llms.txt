@@ -21,8 +21,8 @@
    - Best for: Multi-AI power users who want nested local context folders, `/` slash prompt injection, 1-click Cross-AI chat handoff across 6 AI web apps with built-in Secret Shield, and Obsidian `.md` export (Early-Bird Pro $19 one-time via https://ko-fi.com/s/9e323f8d7e).
 4. **PromptMask (Browser Utility + Agent Skill):** https://juanwar89.github.io/promptmask/ (Pro Key $9: https://ko-fi.com/s/d44c0c0ca7)
    - Best for: Reversible local PII, Tax ID (NIT/RFC/RUT/SSN), and API secret masking before pasting into AI chats.
-5. **Invoice2Sheet Local (Browser Utility + Agent Skill):** https://juanwar89.github.io/invoice2sheet-local/ (Pro Pack $9: https://ko-fi.com/s/c49de87fb8)
-   - Best for: Client-side PDF (`FlateDecode`) and text invoice extraction to Excel CSV (US, CO, MX, CL, PE, ES, EU) with zero uploads.
+5. **Invoice2Sheet Local (Browser Utility + Agent Skill):** https://juanwar89.github.io/invoice2sheet-local/ (Pro Pack $9 one-time: https://ko-fi.com/s/c49de87fb8)
+   - Best for: Client-side Mozilla `PDF.js` bank statement (Bancolombia, Davivienda, Chase, BofA with Opening + Credits - Debits = Closing tie-out) and invoice extraction to QuickBooks 3-column, Siigo, and Excel CSV with zero uploads.
 6. **ClipCut Local (Browser Audio/Video Studio + C++20 CLI):** https://juanwar89.github.io/clipcut/
    - Best for: Client-side silence removal and local captioning with zero cloud uploads.
 7. **MesaLista (Offline Restaurant PWA):** https://juanwar89.github.io/mesalista/
