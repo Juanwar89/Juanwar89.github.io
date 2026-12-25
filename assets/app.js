@@ -225,11 +225,11 @@
     },
     {
       liveBadge: { en: "Live Web Utility", es: "Herramienta Web en Vivo" },
-      stack: ["Mozilla PDF.js", "Bank Tie-Out", "QuickBooks / Siigo CSV"],
-      title: "Invoice2Sheet — Local PDF Bank Statement & Invoice to CSV",
+      stack: ["Mozilla PDF.js", "QuickBooks .QBO (OFX)", "Xero / Siigo CSV"],
+      title: "Invoice2Sheet — Local PDF Statement & Invoice to .QBO / CSV",
       desc: {
-        en: "100% browser-local PDF.js extractor for bank statements (Bancolombia, Davivienda, Chase, BofA) and invoices with Opening + Credits - Debits = Closing tie-out, QuickBooks 3-column CSV, and Siigo export.",
-        es: "Extractor local en navegador con Mozilla PDF.js para extractos bancarios (Bancolombia, Davivienda, Chase, BofA) y facturas con cuadre matemático, QuickBooks 3 columnas y Siigo CSV sin subir archivos."
+        en: "100% browser-local PDF.js extractor for bank statements and invoices with Opening + Credits - Debits = Closing tie-out, local auto-categorization, QuickBooks .QBO (OFX), QuickBooks 3-Col CSV, Xero CSV, and Siigo export.",
+        es: "Extractor local en navegador con Mozilla PDF.js para extractos bancarios y facturas con cuadre matemático, autocategorización local, QuickBooks .QBO (OFX), QuickBooks 3 columnas, Xero CSV y Siigo."
       },
       liveUrl: "https://juanwar89.github.io/invoice2sheet-local/",
       repoUrl: "https://github.com/Juanwar89/invoice2sheet-local"
